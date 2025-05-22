@@ -14,9 +14,9 @@ class TodosTest < ApplicationSystemTestCase
     visit todos_url
     click_on "New todo"
 
-    fill_in "Description", with: @todo.description
-    fill_in "Status", with: @todo.status
-    fill_in "Title", with: @todo.title
+    fill_in "Title", with: "Unique System Test Todo"
+    fill_in "Description", with: "This is a description that is long enough to meet the minimum length requirement"
+    fill_in "Status", with: "incomplete"
     click_on "Create Todo"
 
     assert_text "Todo was successfully created"
@@ -27,9 +27,9 @@ class TodosTest < ApplicationSystemTestCase
     visit todo_url(@todo)
     click_on "Edit this todo", match: :first
 
-    fill_in "Description", with: @todo.description
-    fill_in "Status", with: @todo.status
-    fill_in "Title", with: @todo.title
+    fill_in "Title", with: "Updated System Test Todo"
+    fill_in "Description", with: "This is an updated description that is long enough to meet the minimum length requirement"
+    fill_in "Status", with: "complete"
     click_on "Update Todo"
 
     assert_text "Todo was successfully updated"
