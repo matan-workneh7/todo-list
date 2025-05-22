@@ -17,7 +17,7 @@ class TodosControllerTest < ActionDispatch::IntegrationTest
 
   test "should create todo" do
     assert_difference("Todo.count") do
-      post todos_url, params: { todo: { 
+      post todos_url, params: { todo: {
         title: "Unique Todo Title",
         description: "This is a description that is long enough to meet the minimum length requirement",
         status: "incomplete"

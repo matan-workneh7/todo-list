@@ -42,6 +42,6 @@ class TodoTest < ActiveSupport::TestCase
   test "should save a valid todo" do
     todo = Todo.new(title: "Valid Title", description: "This description is long enough.", status: "complete")
     assert todo.save, "Could not save the valid todo"
-    assert todo.persisted? 
+    assert todo.persisted?
   end
 end
