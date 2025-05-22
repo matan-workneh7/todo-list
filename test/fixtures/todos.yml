@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: "First Todo"
+  description: "This is a description that is long enough to meet the minimum length requirement"
+  status: "incomplete"
+
+two:
+  title: "Second Todo"
+  description: "Another description that is long enough to meet the minimum length requirement"
+  status: "complete"
